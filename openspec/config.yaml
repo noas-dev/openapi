@@ -1,0 +1,14 @@
+schema: spec-driven
+githubCopilot:
+  cloudAgent: true
+
+context: |
+  This extension generates OpenAPI from framework controller metadata; it is independently versioned and maintained.
+  Preserve compatibility with the framework and avoid third-party runtime packages.
+  HTTP middleware metadata does not establish MCP tool authorization.
+
+rules:
+  specs:
+    - Cover DTO, error, security and streaming contract changes when relevant.
+  tasks:
+    - Include focused native assertion tests and run composer ci when the required environment is available.

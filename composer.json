@@ -1,0 +1,20 @@
+{
+    "name": "noas/openapi",
+    "description": "Zero-dependency OpenAPI 3.1 specification generator for Noas.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.4",
+        "noas/framework": "^0.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Noas\\OpenApi\\": "src/"
+        }
+    },
+    "scripts": {
+        "lint": "find src tests -name '*.php' -print0 | xargs -0 -n1 php -l",
+        "test": "php -d zend.assertions=1 -d assert.exception=1 tests/run.php",
+        "ci": ["@lint", "@test"]
+    }
+}
